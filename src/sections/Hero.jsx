@@ -2,7 +2,7 @@ import Image from "next/image";
 import CardSwap, { Card } from "../components/CardSwap";
 const Hero = () => {
     return (
-        <section className="w-full h-[100vh] ">
+        <section className="w-full h-[100vh]  ">
             <div className="max-w-8xl h-[600px]   mx-auto px-6 lg:px-10 py-12 lg:py-20 grid grid-cols-1 lg:grid-cols-2 items-center justify-center gap-10 md:gap-20">
                 <div className="flex flex-col  gap-8 mb-20">
                     <h1 className="text-4xl md:text-6xl font-bold">Websites That Turn Visitors Into Clients <span className="text-lime-400">.</span> </h1>

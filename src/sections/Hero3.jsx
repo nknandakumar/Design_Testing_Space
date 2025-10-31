@@ -1,40 +1,30 @@
 import React from 'react'
-import CardSwapLeft, { Card as CardLeft } from "../components/CardSwapLeft";
+import Image from 'next/image'
+
+import CardsContainer from "../components/CardsContainer";
 const Hero3 = () => {
     return (
-        <section className="w-full">
+        <section className="w-full h-[100vh] relative">
             <div className="max-w-7xl mx-auto px-6 lg:px-10 py-12 lg:py-20">
-                {/* Grid: left content (headline + visual), right sidebar (showreel + copy + CTAs) */}
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                {/* Layout: mobile column, large screens side-by-side with flex */}
+                <div className="flex flex-col lg:flex-row lg:items-start justify-center lg:justify-between gap-10 ">
                     {/* Left column */}
-                    <div className="lg:col-span-7">
+                    <div className="lg:w-7/12">
                         {/* Headline */}
-                        <h1 className="text-4xl leading-[1.15] md:text-6xl md:leading-[1.05] font-bold">Smart AI Automation for Growing Brands.</h1>
+                        <h1 className="text-4xl text-center lg:text-left leading-[1.15] md:text-6xl md:leading-[1.05] font-bold">Web Design That Drives Real Business Growth.</h1>
 
                         {/* Visual (large) */}
-                        <div className="  relative mt-8 sm:mt-10 h-[150px] sm:h-[340px] lg:h-[420px] w-full  rounded-2xl mb-40 ">
-                            <CardSwapLeft
-                                width={450}
-                                height={250}
-                                cardDistance={60}
-                                verticalDistance={70}
-                                delay={5000}
-                                pauseOnHover
-                                skewAmount={6}
-                            >
-                                <CardLeft />
-                                <CardLeft />
-                                <CardLeft />
-                            </CardSwapLeft>
+                        <div className=" lg:hidden relative mt-36 sm:mt-10 h-[150px] sm:h-[340px] lg:h-[320px] w-full  rounded-2xl mb-10  ">
+                         <CardsContainer width={400} height={200} cardDistance={0} verticalDistance={15} />
                         </div>
                     </div>
 
                     {/* Right column */}
-                    <div className="lg:col-span-5  flex flex-col gap-6 mt-6 lg:mt-0">
-            
+                    <div className="lg:w-5/12 flex flex-col gap-6 mt-6 lg:mt-0">
+
 
                         {/* Supporting copy */}
-                        <p className="text-base md:text-2xl text-muted-foreground">Sadewa help you create custom AI agents and assistants to boost productivity and unlock new growth across every team.</p>
+                        <p className="text-base md:text-2xl text-muted-foreground">Custom websites engineered for performance. We blend strategic design with flawless development to help you dominate your market.</p>
 
                         {/* CTAs */}
                         <div className="flex flex-col sm:flex-row gap-3">
@@ -52,6 +42,10 @@ const Hero3 = () => {
                         </div>
                     </div>
                 </div>
+            </div>
+            {/* Centered cards on large screens, unchanged on mobile */}
+            <div className="hidden lg:block absolute left-1/2 -translate-x-1/2 top-[55%]">
+                <CardsContainer />
             </div>
         </section>
     )
