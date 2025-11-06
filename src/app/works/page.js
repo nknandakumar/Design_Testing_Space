@@ -1,6 +1,8 @@
 import Link from 'next/link'
 import Works1 from '../../components/works/Works1'
 import Works2 from '../../components/works/Works2'
+import Works from '../../components/works/Works'
+import Work from '../../components/works/Work1'
 export default function WorksPage() {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center gap-6 bg-[#0A0A0A] ">
@@ -14,6 +16,8 @@ export default function WorksPage() {
         </div  >
       <Works1 />
       <Works2 />
+      <Works />
+      <Work />
     </div>
   )
 }
